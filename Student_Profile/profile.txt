@@ -1,0 +1,6 @@
+Name: Aditya Jaiswal
+Roll Number: YOUR_ROLLNO
+Branch: CSE
+Semester: 6
+Email: your_email@gmail.com
+Updated Semester: 7
